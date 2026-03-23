@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin: 10px 0;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+nav a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  color: #222;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  text-align: center;
+}
+
+.card h2 {
+  color: #1e3c72;
+  font-size: 2rem;
+  border-bottom: 2px solid #ffd700;
+  display: inline-block;
+  margin-bottom: 30px;
+  padding-bottom: 5px;
+}
+
+.list-container {
+  text-align: left;
+  max-width: 650px;
+  margin: auto;
+}
+
+.list-item {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-left: 4px solid #1e3c72;
+  background: #f9f9f9;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.skill-box {
+  background: #f4f7f6;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+  border-top: 5px solid #1e3c72;
+}
+
+.skill-box h3 {
+  margin-top: 0;
+  color: #1e3c72;
+  font-size: 1.2rem;
+}
+
+.project-card {
+  background: #1e3c72;
+  color: white;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 5px;
+  font-style: italic;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.9);
+  margin-top: 50px;
+}
+.btn-cv {
+  display: inline-block;
+  background: #ffd700;
+  color: #1e3c72;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  margin-top: 20px;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.btn-cv:hover {
+  background: white;
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+@media print {
+  /* Afenina ny Menu sy ny Bokotra rehefa atao PDF */
+  nav, .btn-cv, footer {
+    display: none !important;
+  }
+  
+  /* Amboarina ny loko mba ho hita tsara amin'ny taratasy */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #ccc;
+  }
+}
